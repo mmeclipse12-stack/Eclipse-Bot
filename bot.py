@@ -216,4 +216,4 @@ async def bigvouch_fake():
 
     await canal.send(embed=embed)
 
-bot.run("MTUwNTM1OTEwODE3MjE1Mjg5Mg.GhnRAq.CaTGLjYLAYWK7ofdDvNITiTd5nywzb7z4YvaG8")
+bot.run("MTUwNTM1OTEwODE3MjE1Mjg5Mg.GIt_41.fIDPUlIfQ0EtUfGNFBIhfmTYvzrGEiPUlp_W_k")
